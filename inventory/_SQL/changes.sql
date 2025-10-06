@@ -1,0 +1,1 @@
+ALTER TABLE `store` ADD `expires_at` DATE NULL DEFAULT NULL AFTER `subcat_id`;

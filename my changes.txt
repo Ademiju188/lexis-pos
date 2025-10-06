@@ -1,0 +1,30 @@
+- Config Folder
+    index.php
+    
+- W Folder
+    check.php
+    bill.php
+    receipt.php
+
+- Private / Classes Folder
+    - VATServiceCharge.class.php
+
+- Report / vat-service-charge Folder
+    - index.php
+
+DROP TABLE IF EXISTS item_transfer_tracking;
+
+CREATE TABLE IF NOT EXISTS item_transfer_tracking (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    tracking_no_from VARCHAR(50) NOT NULL,
+    tracking_no_to VARCHAR(50) NOT NULL,
+    table_id_from INT NOT NULL,
+    table_id_to INT NOT NULL,
+    user_id_from INT NOT NULL,
+    user_id_to INT NOT NULL,
+    date DATE NOT NULL DEFAULT CURRENT_DATE,
+    time TIME NOT NULL DEFAULT CURRENT_TIME,
+    product_id VARCHAR(255) NOT NULL,
+    quantity INT NOT NULL CHECK (quantity > 0),
+    reason TEXT NULL
+);

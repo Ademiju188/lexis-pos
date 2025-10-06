@@ -1,0 +1,66 @@
+<?php
+/*This website was developed by Kwed.
+Contact Info are as following.
+Facebook kwedbh
+Email: kwedng@gmail.com
+Phone 09078728644 (Call and text Only)
+Whatsapp 08106164751.
+*/
+ require '../private/initialize.php';
+
+ Mike::require_login();
+ Mike::is_kitchen();
+
+ $sql = "SELECT * FROM temp_transactions ";
+ $sql .="WHERE seen = '1' ";
+ $sql .="AND served = '0' ";
+ $sql .= "ORDER BY id DESC ";
+ // print $sql;
+$result = mysqli_query($db,$sql);
+
+ if (mysqli_num_rows($result) >= 1):
+  while ($row = mysqli_fetch_assoc($result)):
+    $full_name = Admin::find_by_id($row['sold_by']);
+    $product = Store::find_by_idnumb($row['product_id']);
+    $category = Category::find_by_id($product->cat_id);
+
+    if ($category->name != KITCHEN_CATEGORY) {continue;}
+
+
+    ?>
+     <tr>
+      <th class="text-center" scope="row"><button type="submit" class="btn btn-success serve" id="<?php print $row['id'] ?>">Serve</button></th>
+      <th class="text-center" scope="row"><?php print Mike::h($full_name->username) ?></th>
+      <td class="text-center"><?php print Mike::h($row['table_no']) ?></td>
+      <td class="text-center"><?php print Mike::h($product->name) ?></td>
+      <td class="text-center"><?php print Mike::h($row['qty_sold']) ?></td>
+      <td class="text-center"><?php print Mike::h($row['time_only']) ?></td>
+    </tr>
+
+<?php
+  endwhile;
+  endif; ?>
+
+  <script type="text/javascript">
+      function load_not_served() {
+            $.get({
+        url: "new_served.php",
+        success:function(data) {
+          $(".not_serve").html(data)
+        }
+      })
+    }
+
+        $(".serve").click(function() {
+       var seen_report = $(this).attr('id');
+       $(seen_report).fadeOut("fast");
+       $.post({
+        url:"update_served.php",
+        data: {seen_report:seen_report},
+        success: function(data) {
+          // $(".sssss").text(data)
+          load_not_served();
+        }
+       })
+     })
+ </script>

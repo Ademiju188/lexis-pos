@@ -1,0 +1,32 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    font-family: "poppins", sans-serif !important;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+    border: 1px solid rgb(177, 174, 174);
+    color: #212529;
+}
+
+td {
+    border: 1px solid rgb(177, 174, 174);
+    padding: 20px;
+    font-size: 13px !important;
+    font-family: "poppins", sans-serif !important;
+}
+
+th {
+    border: 1px solid rgb(177, 174, 174);
+    padding: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    font-family: "poppins" sans-serif !important;
+}

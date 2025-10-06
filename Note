@@ -1,0 +1,32 @@
+ALTER TABLE site_settings
+
+add docket int default 0;
+
+
+ALTER TABLE site_settings
+
+add tax int default 0;
+
+
+ALTER TABLE bill
+
+add c_printed int default 0;
+
+ALTER TABLE receipt
+
+add c_printed int default 0;
+
+
+ALTER TABLE `users` ADD `file` VARCHAR(255) NULL DEFAULT 'noimage.png' AFTER `status`;
+ALTER TABLE `temp_transactions` ADD `category` VARCHAR(255) NULL DEFAULT NULL AFTER `profit`;
+ALTER TABLE `temp_transactions` ADD `voided` INT(11) NULL DEFAULT '0' AFTER `category`;
+ALTER TABLE `temp_transactions` ADD `vat` DECIMAL(65) NULL DEFAULT '0.00' AFTER `voided`;
+
+ALTER TABLE `store` ADD `file` TEXT CHARACTER SET utf8 COLLATE utf8_general_ci NULL AFTER `subcat_id`;
+
+ALTER TABLE `store` CHANGE `file` `file` TEXT CHARACTER SET utf8 COLLATE utf8_general_ci NULL DEFAULT 'noimage.png';
+
+
+
+
+

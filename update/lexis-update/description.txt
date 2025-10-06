@@ -1,0 +1,3 @@
+DESCRIPTION
+
+You will replace the general_header, general_footer and general_sidebar under club/private/shared with the ones i zipped then you will paste the general_report under club/report . 

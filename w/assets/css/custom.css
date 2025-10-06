@@ -1,0 +1,205 @@
+/* AUTHENTICATION PAGE */
+[v-cloak] {
+	display: none !important;
+}
+body.auth-page {
+	background-image: url("../img/flat-bg.jpg");
+	/* background-position: top; */
+	background-size: cover;
+	background-repeat: no-repeat;
+	border-bottom: none;
+	font-size: 0.83rem;
+}
+
+body.auth-page .navbar {
+	border-bottom: none;
+}
+
+body.auth-page .navbar .navbar-nav .nav-item .nav-link {
+	color: #fff;
+}
+
+body.auth-page .navbar-brand {
+	color: #fff;
+}
+
+body.auth-page .login-btn {
+	background: -webkit-linear-gradient(45deg, #8e24aa, #ff6e40) !important;
+	background: -moz- linear-gradient(45deg, #8e24aa, #ff6e40) !important;
+	background: -o-linear-gradient(45deg, #8e24aa, #ff6e40) !important;
+	background: linear-gradient(45deg, #8e24aa, #ff6e40) !important;
+	color: #fff;
+}
+
+body.auth-page .card .card-header {
+	margin-bottom: 1rem;
+}
+
+.department-container .btn {
+	background-color: #fff;
+	color: #fe4181;
+	transition: 0.5s;
+}
+
+.department-container .btn.active {
+	background-color: #f33576;
+	color: #fff;
+	transition: 0.5s;
+}
+
+.department-container .btn:hover {
+	background-color: #f33576;
+	color: #fff;
+	transition: 0.5s;
+}
+
+/* APPS */
+#home .card-default .card-header {
+	padding-top: 1rem;
+	padding-bottom: 1rem;
+	margin-bottom: 0;
+	display: flex;
+	justify-content: space-between;
+	background-color: transparent;
+	border-bottom: none;
+	flex-wrap: wrap;
+	text-transform: capitalize;
+}
+
+#home .card-default .card-header h2.sub {
+	/* max-width: 50px; */
+	text-overflow: ellipsis;
+	overflow: hidden;
+	text-transform: capitalize;
+	color: #2f2f2f;
+	font-size: 0.9rem;
+	white-space: nowrap;
+}
+
+#home .card .h2 {
+	font-size: 1.42rem;
+}
+
+@media (max-width: 760px) {
+	#home .card .h2 {
+		font-size: 1.12rem;
+	}
+}
+
+#home .card .card-header {
+	padding: 0.75rem 0.5rem;
+}
+
+#home .card .card-header h2 {
+	font-size: 0.9rem;
+}
+
+#home .card .card-header p {
+	font-size: 0.75rem;
+}
+
+#home .card p.price {
+	font-size: 0.8rem;
+}
+
+#home .card span.qty {
+	color: #fff;
+	font-size: 13px;
+}
+
+#home .badge {
+	padding: 0.6em 0.84em;
+	font-weight: 500;
+	position: relative;
+	margin-bottom: 5px;
+}
+
+#home .product-heading {
+	font-size: 1.175rem;
+	color: #31343d;
+	margin-bottom: 20px;
+}
+
+#home .card .icon-sm {
+	width: 11px;
+	height: 11px;
+	line-height: 11px;
+	border-radius: 50%;
+	padding: 0;
+	text-align: center;
+	margin-top: 2px;
+}
+
+#home .card .price {
+	font-size: 0.85rem;
+	color: #fff;
+}
+#home .card.product {
+	padding: 10px 8px;
+}
+
+#home .product .btn {
+	padding: 0.22rem 1rem;
+	box-shadow: none;
+	font-size: 0.8375rem;
+}
+
+#home .card.checklist .card-body {
+	padding: 0.75rem 0.85rem;
+}
+
+#home .card.checklist .table thead th {
+	text-transform: capitalize;
+	color: #31343d;
+	border-bottom: 0;
+}
+
+#home .card.checklist .card-footer {
+	padding: 0.75rem 0.85rem;
+}
+
+#home .card.checklist .card-footer span,
+#home .modal-body span {
+	font-size: 17px;
+	color: #f33576;
+	font-weight: 500;
+	margin-bottom: 12px;
+}
+
+#home .item-quantity .btn {
+	padding: 0.1rem 0.2rem !important;
+}
+
+#home .item-quantity .form-control {
+	padding: 0.1rem 0.2rem !important;
+	height: auto;
+	border-radius: 0;
+}
+
+/* ADMIN */
+.table-responsive .report-heading {
+	color: #3c8dbc;
+	font-size: 1.3rem;
+}
+
+/* COMPANY LOGO */
+.logo-box {
+	max-width: 100%;
+	max-height: 300px;
+	overflow: hidden;
+}
+
+.logo-box img {
+	width: 100%;
+	border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+	.table-responsive .report-heading {
+		color: #3c8dbc;
+		font-size: 1.05rem;
+	}
+	.table thead th {
+		text-transform: capitalize;
+	}
+}

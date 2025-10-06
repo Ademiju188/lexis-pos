@@ -1,0 +1,29 @@
+<VirtualHost *:80>
+    DocumentRoot "C:/xampp/htdocs"
+    ServerName localhost
+
+    <Directory "C:/xampp/htdocs">
+        Options Indexes FollowSymLinks
+        AllowOverride All
+        Require all granted
+    </Directory>
+
+    # Optional: Custom log files (recommended for debugging)
+    ErrorLog "logs/lounge-error.log"
+    CustomLog "logs/lounge-access.log" common
+</VirtualHost>
+
+<VirtualHost *:88>
+    DocumentRoot "C:/xampp/htdocs"
+    ServerName localhost
+
+    <Directory "C:/xampp/htdocs">
+        Options Indexes FollowSymLinks
+        AllowOverride All
+        Require all granted
+    </Directory>
+
+    # Optional: Custom log files (recommended for debugging)
+    ErrorLog "logs/lounge-error.log"
+    CustomLog "logs/lounge-access.log" common
+</VirtualHost>

@@ -1,0 +1,49 @@
+{
+    "environments": {
+        "local": {
+            "server": "localhost",
+            "default": {
+                "db_name": "",
+                "db_user": "",
+                "db_pass": ""
+            },
+            "departments": {
+                "lounge": {
+                    "db_name": "lounge",
+                    "db_user": "root",
+                    "db_pass": ""
+                },
+                "store": {
+                    "db_name": "store",
+                    "db_user": "root",
+                    "db_pass": ""
+                },
+                "restaurant": {
+                    "db_name": "restaurant",
+                    "db_user": "root",
+                    "db_pass": ""
+                }
+            }
+        },
+        "production": {
+            "server": "localhost",
+            "default": {
+                "db_name": "prod_lounge",
+                "db_user": "prod_user",
+                "db_pass": "secure_password"
+            },
+            "departments": {
+                "lounge": {
+                    "db_name": "prod_lounge",
+                    "db_user": "lounge_user",
+                    "db_pass": "lounge_pass123"
+                },
+                "store": {
+                    "db_name": "prod_store",
+                    "db_user": "store_user",
+                    "db_pass": "store_pass123"
+                }
+            }
+        }
+    }
+}
